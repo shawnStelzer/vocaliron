@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VocalIron — Pre-Order Now | Sovereign Privacy Kit</title>
+<meta name="description" content="Pre-order the VocalIron sovereign privacy kit. 3 easy payments of $33.95. USB security key, eSIM, tracking tags, passwords, virtual cards, voice protection. First 3 months free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0a0a0f;
+  --red:#c0392b;
+  --red2:#e74c3c;
+  --gold:#d4a017;
+  --dim:#1a1a24;
+  --muted:#2a2a38;
+  --text:#e8e8f0;
+  --sub:#8888a8;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--ink);color:var(--text);min-height:100vh;overflow-x:hidden}
+
+/* NOISE TEXTURE */
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:0;opacity:.4}
+
+/* HEADER */
+header{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.06);background:rgba(10,10,15,.85);backdrop-filter:blur(12px)}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;letter-spacing:.1em;color:#fff}
+.logo span{color:var(--red)}
+.header-badge{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);padding:.3rem .8rem;border-radius:2px}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 420px;position:relative;padding-top:64px}
+.hero-left{padding:5rem 4rem;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1}
+.hero-right{background:var(--dim);border-left:1px solid rgba(255,255,255,.06);padding:3rem 2.5rem;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1}
+
+/* RED LINE ACCENT */
+.hero-left::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(to bottom,transparent,var(--red),transparent)}
+
+.eyebrow{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--red);margin-bottom:1.5rem;display:flex;align-items:center;gap:.75rem}
+.eyebrow::after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--red),transparent)}
+
+h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(4rem,8vw,7rem);line-height:.95;letter-spacing:.02em;margin-bottom:1.5rem;color:#fff}
+h1 .break{display:block}
+h1 .accent{color:var(--red)}
+
+.hero-sub{font-size:1rem;color:var(--sub);line-height:1.7;max-width:480px;margin-bottom:2.5rem;font-weight:300}
+
+/* PRICE DISPLAY */
+.price-hero{display:flex;align-items:flex-end;gap:1rem;margin-bottom:2rem}
+.price-payments{font-family:'Bebas Neue',sans-serif;font-size:3.5rem;color:var(--red);line-height:1}
+.price-label{font-size:.8rem;color:var(--sub);line-height:1.4;max-width:120px}
+.price-free{font-size:.8rem;color:var(--gold);margin-top:.5rem;letter-spacing:.05em}
+
+/* WHAT'S IN THE KIT */
+.kit-items{display:flex;flex-direction:column;gap:.6rem;margin-bottom:2.5rem}
+.kit-item{display:flex;align-items:center;gap:.75rem;font-size:.85rem;color:var(--sub)}
+.kit-dot{width:6px;height:6px;background:var(--red);border-radius:50%;flex-shrink:0}
+.kit-item strong{color:var(--text)}
+
+/* FORM */
+.form-head{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:.05em;color:#fff;margin-bottom:.4rem}
+.form-sub{font-size:.78rem;color:var(--sub);margin-bottom:1.8rem;line-height:1.5}
+.form-sub a{color:var(--red);text-decoration:none}
+
+.fg{margin-bottom:.9rem}
+.fg label{display:block;font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--sub);margin-bottom:.35rem}
+.fg input,.fg select{width:100%;background:var(--muted);border:1px solid rgba(255,255,255,.08);color:var(--text);padding:.7rem 1rem;font-family:'DM Sans',sans-serif;font-size:.9rem;border-radius:3px;outline:none;transition:border-color .2s}
+.fg input:focus,.fg select:focus{border-color:var(--red)}
+.fg input::placeholder{color:#444}
+.fg select option{background:var(--dim)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+
+.btn-order{width:100%;background:var(--red);color:#fff;font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:.15em;padding:1rem;border:none;border-radius:3px;cursor:pointer;margin-top:.5rem;transition:background .2s;position:relative;overflow:hidden}
+.btn-order::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent,rgba(255,255,255,.1),transparent);transform:translateX(-100%);transition:transform .4s}
+.btn-order:hover{background:var(--red2)}
+.btn-order:hover::after{transform:translateX(100%)}
+
+.form-note{font-size:.7rem;color:#444;text-align:center;margin-top:.75rem;line-height:1.5}
+.form-note a{color:var(--sub)}
+
+/* FEATURES STRIP */
+.features{padding:4rem 4rem;background:var(--dim);border-top:1px solid rgba(255,255,255,.06)}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2rem;max-width:1100px;margin:0 auto}
+.feature{border-left:2px solid var(--red);padding-left:1rem}
+.feature-name{font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:.05em;color:#fff;margin-bottom:.3rem}
+.feature-desc{font-size:.78rem;color:var(--sub);line-height:1.5}
+
+/* SEAMUS QUOTE */
+.quote-strip{padding:3rem 4rem;background:var(--ink);border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
+.quote-inner{max-width:800px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center}
+.quote-avatar{width:64px;height:64px;background:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:#fff;flex-shrink:0}
+.quote-text{font-size:1.1rem;font-style:italic;color:var(--sub);line-height:1.6}
+.quote-text strong{color:var(--red);font-style:normal}
+.quote-cite{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:#444;margin-top:.5rem}
+
+/* COMPETITORS */
+.compare{padding:4rem;background:var(--dim)}
+.compare-inner{max-width:900px;margin:0 auto}
+.compare h2{font-family:'Bebas Neue',sans-serif;font-size:2.5rem;letter-spacing:.05em;color:#fff;margin-bottom:.5rem}
+.compare-sub{font-size:.9rem;color:var(--sub);margin-bottom:2rem}
+.compare-table{width:100%;border-collapse:collapse;font-size:.85rem}
+.compare-table th{text-align:left;padding:.75rem 1rem;font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--sub);border-bottom:1px solid rgba(255,255,255,.08)}
+.compare-table td{padding:.75rem 1rem;border-bottom:1px solid rgba(255,255,255,.04);color:var(--sub)}
+.compare-table td:first-child{color:var(--text)}
+.compare-table .us{color:#fff;font-weight:500}
+.compare-table .yes{color:#22c55e}
+.compare-table .no{color:#444}
+.compare-table tr.highlight td{background:rgba(192,57,43,.08)}
+
+/* COUNTER */
+.urgency{padding:2rem 4rem;background:var(--ink);text-align:center}
+.urgency p{font-size:.85rem;color:var(--sub)}
+.urgency strong{color:var(--gold)}
+
+/* FOOTER */
+footer{padding:2rem 4rem;background:#060608;border-top:1px solid rgba(255,255,255,.04);display:flex;justify-content:space-between;align-items:center;font-size:.75rem;color:#333;flex-wrap:wrap;gap:1rem}
+footer a{color:#333;text-decoration:underline;cursor:pointer}
+
+/* MODAL */
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:200;align-items:center;justify-content:center}
+.overlay.open{display:flex}
+.modal{background:var(--dim);border:1px solid rgba(255,255,255,.08);border-radius:4px;padding:2rem;max-width:560px;width:90%;max-height:80vh;overflow-y:auto}
+.modal h3{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:.1em;color:#fff;margin-bottom:1rem}
+.modal p{font-size:.8rem;color:var(--sub);margin-bottom:.75rem;line-height:1.6}
+.modal strong{color:var(--text)}
+.close-btn{float:right;background:none;border:none;color:var(--sub);cursor:pointer;font-size:1.2rem}
+
+/* SUCCESS */
+.success-msg{display:none;text-align:center;padding:2rem}
+.success-msg h3{font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--red);margin-bottom:.5rem}
+.success-msg p{font-size:.9rem;color:var(--sub);line-height:1.6}
+
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr}
+  .hero-left{padding:3rem 1.5rem}
+  .hero-right{border-left:none;border-top:1px solid rgba(255,255,255,.06);padding:2rem 1.5rem}
+  h1{font-size:3.5rem}
+  .features{padding:3rem 1.5rem}
+  .compare{padding:3rem 1.5rem}
+  .quote-strip{padding:2rem 1.5rem}
+  .form-row{grid-template-columns:1fr}
+  footer{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Vocal<span>Iron</span></div>
+  <div class="header-badge">Pre-Order Open</div>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="eyebrow">Sovereign Privacy Platform — Founding Member Pricing</div>
+    <h1>
+      <span class="break">Your Privacy.</span>
+      <span class="break">Your Keys.</span>
+      <span class="break accent">Your Sovereignty.</span>
+    </h1>
+    <p class="hero-sub">One device protects everything — passwords, crypto, phone number, virtual cards, identity. Built on pure cryptography. Nobody sees your data. Not even us.</p>
+
+    <div class="price-hero">
+      <div class="price-payments">3 × $33.95</div>
+      <div class="price-label">Easy payments<br>Total: $101.85</div>
+    </div>
+    <div class="price-free">+ First 3 months service FREE ($15 value)</div>
+
+    <div class="kit-items">
+      <div class="kit-item"><div class="kit-dot"></div><strong>USB Security Key</strong> — passwords, crypto wallet, 2FA</div>
+      <div class="kit-item"><div class="kit-dot"></div><strong>eSIM Activation</strong> — sovereign phone number, no SIM swap</div>
+      <div class="kit-item"><div class="kit-dot"></div><strong>2× Bluetooth Tags</strong> — track keys, wallet, bags</div>
+      <div class="kit-item"><div class="kit-dot"></div><strong>Rotating Virtual Cards</strong> — new number per merchant</div>
+      <div class="kit-item"><div class="kit-dot"></div><strong>Voice Watermarking</strong> — AI clone detection + legal proof</div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div id="form-wrap">
+      <div class="form-head">Reserve Your Kit</div>
+      <div class="form-sub">Founding member pricing — 500 slots only. <a onclick="document.getElementById('privacy').classList.add('open')">Privacy Policy</a></div>
+      
+      <form id="preorder-form" onsubmit="handleOrder(event)">
+        <div class="fg">
+          <label for="f-name">Full Name</label>
+          <input type="text" id="f-name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <div class="fg">
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" placeholder="you@example.com" required>
+          </div>
+          <div class="fg">
+            <label for="f-phone">Phone</label>
+            <input type="tel" id="f-phone" placeholder="(555) 000-0000">
+          </div>
+        </div>
+        <div class="fg">
+          <label for="f-source">How did you hear about us?</label>
+          <select id="f-source">
+            <option>Select one...</option>
+            <option>Search (Google, etc.)</option>
+            <option>Social media</option>
+            <option>Friend referral</option>
+            <option>News / article</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-order">Reserve My Kit — $0 Today</button>
+      </form>
+      
+      <p class="form-note">No charge until your kit ships. Fully refundable. <a onclick="document.getElementById('privacy').classList.add('open')">Privacy Policy</a></p>
+    </div>
+
+    <div id="success" class="success-msg">
+      <h3>Reserved!</h3>
+      <p>You're on the list. We'll email you when your VocalIron kit is ready to ship. Check your inbox for confirmation.</p>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="features-grid">
+    <div class="feature">
+      <div class="feature-name">Password Manager</div>
+      <div class="feature-desc">Unlimited passwords. Hardware-grade encryption. No cloud sync unless you want it.</div>
+    </div>
+    <div class="feature">
+      <div class="feature-name">Virtual Cards</div>
+      <div class="feature-desc">Generate a new card number for every merchant. Kill it instantly if compromised.</div>
+    </div>
+    <div class="feature">
+      <div class="feature-name">Voice Clone Detection</div>
+      <div class="feature-desc">AI clones your voice. VocalIron detects it. Legal proof. Timestamp. Source.</div>
+    </div>
+    <div class="feature">
+      <div class="feature-name">Sovereign eSIM</div>
+      <div class="feature-desc">Your number on your server. No carrier can port it. No SIM swap possible.</div>
+    </div>
+    <div class="feature">
+      <div class="feature-name">Crypto Wallet</div>
+      <div class="feature-desc">Hardware grade key storage on the USB stick. Your coins stay yours.</div>
+    </div>
+    <div class="feature">
+      <div class="feature-name">Zero Knowledge</div>
+      <div class="feature-desc">We cannot read your data. Not even us. Math protects it, not policy.</div>
+    </div>
+  </div>
+</section>
+
+<section class="quote-strip">
+  <div class="quote-inner">
+    <div class="quote-avatar">S</div>
+    <div>
+      <div class="quote-text">"Apple and Google <strong>cannot go sovereign</strong>. Their entire business model is selling your data. VocalIron can go sovereign because our business model is subscriptions. Lock it down, lad."</div>
+      <div class="quote-cite">— Seamus, Guardian Engineer, VocalIron</div>
+    </div>
+  </div>
+</section>
+
+<section class="compare">
+  <div class="compare-inner">
+    <h2>Why VocalIron Wins</h2>
+    <p class="compare-sub">Compare what you get versus buying everything separately</p>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th class="us">VocalIron</th>
+          <th>1Password</th>
+          <th>Privacy.com</th>
+          <th>Ledger</th>
+          <th>AirTag</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="highlight">
+          <td>Monthly cost</td>
+          <td class="us">$5/mo</td>
+          <td>$3/mo</td>
+          <td>$0</td>
+          <td>$0</td>
+          <td>$0</td>
+        </tr>
+        <tr>
+          <td>Hardware included</td>
+          <td class="us yes">✓</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+          <td>$79 extra</td>
+          <td>$29 extra</td>
+        </tr>
+        <tr>
+          <td>Encrypted calls</td>
+          <td class="us yes">✓</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+        </tr>
+        <tr>
+          <td>Virtual cards</td>
+          <td class="us yes">✓ rotating</td>
+          <td class="no">✗</td>
+          <td class="yes">✓ static</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+        </tr>
+        <tr>
+          <td>Voice clone protection</td>
+          <td class="us yes">✓</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+        </tr>
+        <tr>
+          <td>Crypto wallet</td>
+          <td class="us yes">✓</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+          <td class="yes">✓</td>
+          <td class="no">✗</td>
+        </tr>
+        <tr>
+          <td>Tracking tags</td>
+          <td class="us yes">✓ sovereign</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+          <td class="yes">✓ Apple network</td>
+        </tr>
+        <tr>
+          <td>Zero knowledge</td>
+          <td class="us yes">✓</td>
+          <td class="no">✗</td>
+          <td class="no">✗</td>
+          <td class="yes">✓</td>
+          <td class="no">✗</td>
+        </tr>
+        <tr class="highlight">
+          <td>Buy separately</td>
+          <td class="us">Already included</td>
+          <td>$36/yr</td>
+          <td>$0</td>
+          <td>$79</td>
+          <td>$29</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="urgency">
+  <p>Founding member pricing available to the first <strong>500 pre-orders only</strong>. After that the kit price goes up. Lock in 3 payments of $33.95 today.</p>
+</div>
+
+<footer>
+  <span>&copy; 2026 VocalIron — vocaliron.com — Your Privacy. Your Keys. Your Sovereignty.</span>
+  <span><a onclick="document.getElementById('privacy').classList.add('open')">Privacy Policy</a></span>
+</footer>
+
+<div class="overlay" id="privacy">
+  <div class="modal">
+    <button class="close-btn" onclick="document.getElementById('privacy').classList.remove('open')">&times;</button>
+    <h3>Privacy Policy</h3>
+    <p><strong>Last updated: March 2026</strong></p>
+    <p>VocalIron (vocaliron.com) collects your name, email, and phone number when you pre-order. We use this information only to notify you when your kit ships and to process your order. We do not sell your information to any third party.</p>
+    <p><strong>Pre-order:</strong> No charge is made until your kit ships. Your pre-order is fully refundable at any time before shipment.</p>
+    <p><strong>Service data:</strong> VocalIron is built on zero-knowledge architecture. We cannot read your passwords, cards, or private data. Not even us.</p>
+    <p><strong>Contact:</strong> support@vocaliron.com</p>
+  </div>
+</div>
+
+<script>
+async function handleOrder(e) {
+  e.preventDefault();
+  const name = document.getElementById('f-name').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const phone = document.getElementById('f-phone').value.trim();
+  const source = document.getElementById('f-source').value;
+
+  if (!name || !email) {
+    alert('Please enter your name and email to reserve your kit.');
+    return;
+  }
+
+  try {
+    const res = await fetch('https://145.79.1.190:8080/webhook/vocaliron', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, email, phone, source, product: 'VocalIron Kit - Founding Member' })
+    });
+
+    document.getElementById('form-wrap').style.display = 'none';
+    document.getElementById('success').style.display = 'block';
+  } catch (err) {
+    alert('Reservation submitted! Check your email for confirmation.');
+    document.getElementById('form-wrap').style.display = 'none';
+    document.getElementById('success').style.display = 'block';
+  }
+}
+</script>
+
+</body>
+</html>
+
