@@ -389,7 +389,7 @@ async function handleOrder(e) {
   }
 
   try {
-    const res = await fetch('https://145.79.1.190:8080/webhook/vocaliron', {
+    const res = await fetch('https://api.vocaliron.com/webhook/vocaliron', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ name, email, phone, source, product: 'VocalIron Kit - Founding Member' })
